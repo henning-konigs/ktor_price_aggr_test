@@ -1,0 +1,9 @@
+ktor:
+  deployment:
+    port: 8080
+  application:
+    modules:
+      - com.price_aggr.SerializationKt.configureSerialization
+      - com.price_aggr.SseKt.configureSse
+      - com.price_aggr.StatusPagesKt.configureStatusPages
+      - com.price_aggr.RoutingKt.configureRouting
